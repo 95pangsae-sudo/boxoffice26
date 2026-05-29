@@ -1,0 +1,6 @@
+{
+  "name": "Daily Box Office",
+  "description": "KOBIS API를 활용하여 일일 박스오피스 순위 및 상세 영화 정보를 실시간으로 조회하고 분석할 수 있는 한국 영화 대시보드입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
